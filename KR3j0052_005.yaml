@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3j0052/krp/v1/juan/5
+seq: 5
+front:
+  text: 學齊先生無書不讀讀而有所疑則思思而有所得則録名之曰占畢所以惠後學者至矣然豈先生自為之說哉曰土王於季夏曰無極而太極曰逸詩句曰孟荀揚言性曰飲食衣服變古曰屈原橘頌曰日隨天左旋曰三數乘四曰中庸心性曰不徹薑食曰守令愛民一以紫陽夫子之書為證先生學紫陽者也紫陽之誨人曰學問思辨四者皆所以窮理先生此書其學問思辨而窮理者歟學者其即是書而求先生之心因先生而求紫陽之心景定壬戌冬至門生鄱陽郭困拜手謹跋
+  hash: sha256:74d5a7d6826b2a0ca1f40e18e5f44fb6d1f4de7a98dac21735beb70576fa460f
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3j0052_WYG_005-1a, image: WYG0854/WYG0854-0059c.png}
+body:
+  text: 學齊占畢原跋
+  hash: sha256:7e0c26a195f5e935c44b8bbc0834e4ee6d7eb286f3df29685de2236a02a673a1
+metadata:
+  title: 學齋佔畢
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:21:09.760993'
+  juan_title: 原跋
+  source:
+    repository: kanripo
+    path: KR3j0052/KR3j0052_005.txt
+hash: sha256:32e55ffd377ecadd5ad7eef53ce67f88718032016a7c05e6d3c0f68d3bfc1651
