@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR3j0052/krp/v1/juan/5
 seq: 5
-front:
-  text: 學齋先生無書不讀讀而有所疑則思思而有所得則録名之曰占畢所以惠後學者至矣然豈先生自為之説哉曰土王於季夏曰無極而太極曰逸詩句曰孟荀揚言性曰飲食衣服變古曰屈原橘頌曰日隨天左旋曰三數乘四曰中庸心性曰不徹薑食曰守令愛民一以紫陽夫子之書為證先生學紫陽者也紫陽之誨人曰學問思辨四者皆所以窮理先生此書其學問思辨而窮理者歟學者其即是書而求先生之心因先生而求紫陽之心景定壬戌冬至門生鄱陽郭困拜手謹跋
-  hash: sha256:14d36d2d182416da62bc28fd8c7eba4e6d504d86c69408c9dafb5d378bb93d88
+body:
+  text: 學齋先生無書不讀讀而有所疑則思思而有所得則録名之曰占畢所以惠後學者至矣然豈先生自為之説哉曰土王於季夏曰無極而太極曰逸詩句曰孟荀揚言性曰飲食衣服變古曰屈原橘頌曰日隨天左旋曰三數乘四曰中庸心性曰不徹薑食曰守令愛民一以紫陽夫子之書為證先生學紫陽者也紫陽之誨人曰學問思辨四者皆所以窮理先生此書其學問思辨而窮理者歟學者其即是書而求先生之心因先生而求紫陽之心景定壬戌冬至門生鄱陽郭困拜手謹跋學齋占畢原跋
+  hash: sha256:0d8c3fb8b8d90392f9b24442cc8ee1f42059cda8b6e669150509de9fcdc2d298
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3j0052_WYG_005-1a, image: WYG0854/WYG0854-0059c.png}
-body:
-  text: 學齋占畢原跋
-  hash: sha256:3e459d33994bebc014fbf7efad523673de59df29a43a22ed48b3db0b61709088
 metadata:
   title: 學齋佔畢
   edition:
@@ -18,4 +15,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3j0052/KR3j0052_005.txt
-hash: sha256:acdc0ede6f392cc89c6a820315e4fe546c8bff3fd5c8dcab2bdd9c4f030ccd0a
+hash: sha256:b468dcd24424028fb346ee56ca0a3b6cd8a4a413bbe65064c94a900c58d86619
